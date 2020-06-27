@@ -27,6 +27,20 @@ Note: These profiles are hosted online using Github-Pages. You can see the exact
 You can create your own profiles and load them locally as well using file://\<path to your json\>. However, be wary that these strings are processed by Java 11's String.format function, so you might need some programming knowledge to create the correct string. 
 Also, only "HTTP get" servers will work.
 
+# Do I need Java?
+No, you don't to download anything other than the zip files from the download page. Starting from Java 9, Oracle will not provide any more JRE binaries. Hence you cannot get "java" even if you wanted to. You will need to install the developer version (JDK), and then you can use the cross-platform "StockD.jar" from the releases.
+
+However, I have already provided platform-specific JREs necessary for running the application in the platform-specific corresponding zip files. I advise you to make use of them.
+
+# How to report Bugs?
+Use Github Issues: https://github.com/virresh/StockD/issues
+
+# How to get help?
+I've created a chatroom for all StockD users to connect with each other. You're welcome to use it: https://gitter.im/virresh/StockD
+
+# How to contribute?
+You can find information on contributing at https://github.com/virresh/StockD/wiki/Contributing
+
 # Known Limitations  
 - The indices selected in the preferences do not affect Equity Data. They are only for the indices data that is downloaded separately. Also many of them do not work. I've ported them as-is from the old software, however, it doesn't seem to be working. If someone can help figure this out, it'll be great.
 - Options and Currency Futures does not work. I was not able to understand the data fully and was short on time, so they are just there and do not work at the moment.
