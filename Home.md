@@ -13,3 +13,9 @@ The advantage of loading a configuration file is as follows:
 - The configurations can be hosted online, so just sharing a URL will suffice 
 
 I will continue to provide a basic configuration file for everyone, free of cost. If anyone would like me to host their configuration file, do let me know on the gitter chat-room.
+
+## How to get Started?
+
+Get the quickstart instructions here: https://github.com/virresh/StockD#steps-to-run-for-users  
+Get the detailed guide at: https://github.com/virresh/StockD/wiki/User-Guide
+
