@@ -1,5 +1,33 @@
-# How to download StockD?
+# How to download StockD?  
+You will get the downloadable files at https://github.com/virresh/StockD/releases/latest .
+#### How to know which files to download?
+Download the .zip file corresponding to your operating system. For example, if you are using Windows, download [StockD_Windows_x64.zip](https://github.com/virresh/StockD/releases/download/4.0/StockD_Windows_x64.zip), If you're using Linux, download [StockD_Linux_x64.zip](https://github.com/virresh/StockD/releases/download/4.0/StockD_Linux_x64.zip) etc. 
+Note that links to zip files on this page can be outdated, hence it's recommended to download from the above link to always get the latest release.
 
-# How to use StockD?
+# How to use StockD?  
+- Unzip the downloaded file (You may need an application like 7-zip if your platform doesn't have native .zip support)
+- Please extract the files into a new directory. Do not just double click. Use right-click, and then select Extract To / Extract Here, or whatever similar option you have.
+- On Windows:  
+Simply double click on Launcher.bat, that's all.
+- On Linux and MacOS:  
+Open a terminal and navigate to the unzipped location. Now from the terminal, type `./Launcher.sh` or `./LauncherMac.sh` as applicable
 
-# What do the options mean?
+# Understanding the GUI
+The main has a from date and a to date. This marks the interval within which you want to download data for. Select this interval and click download, your download should start.  
+For a detailed set of configuration, you can open the preferences window. You'll find various options for customizing the downloader, for e.g the location of downloaded files, the server to download from, skipping over weekends etc etc.
+
+### What are Link Profiles?  
+NSE has three different links on which it serves data. Some links stop working at times and this becomes a problem. To prevent this, I've introduced a dynamically load-able link profile. This profile has links to all the servers. Load whichever profile you wish to use, and the data will be downloaded from there.
+The three available profiles are:  
+- NSE Old: This is NSE's www1 server
+- NSE Daily: This is NSE's "daily" server. The one that you will see on the new official website under "daily" section
+- NSE Archives: This is NSE's "Archives" server. The one that you will see on the new official website under "archives" section
+
+# Known Limitations  
+- The indices selected in the preferences do not affect Equity Data. They are only for the indices data that is downloaded separately. Also many of them do not work. I've ported them as-is from the old software, however, it doesn't seem to be working. If someone can help figure this out, it'll be great.
+- Options and Currency Futures does not work. I was not able to understand the data fully and was short on time, so they are just there and do not work at the moment.
+
+# Tips  
+- Uncheck all indices if you only need data of scrips. This will improve the speed
+- If downloading large historical data, download in off-market hours, especially night time. 
+- When closing the preferences window, saving preferences takes a while. So if it seems like the PC hanged, it has not, it's working in the background. Please be patient.
