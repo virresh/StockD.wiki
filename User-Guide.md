@@ -23,6 +23,10 @@ The three available profiles are:
 - NSE Daily: This is NSE's "daily" server. The one that you will see on the new official website under "daily" section
 - NSE Archives: This is NSE's "Archives" server. The one that you will see on the new official website under "archives" section
 
+Note: These profiles are hosted online using Github-Pages. You can see the exact files at: https://github.com/virresh/StockD/tree/gh-pages
+You can create your own profiles and load them locally as well using file://\<path to your json\>. However, be wary that these strings are processed by Java 11's String.format function, so you might need some programming knowledge to create the correct string. 
+Also, only "HTTP get" servers will work.
+
 # Known Limitations  
 - The indices selected in the preferences do not affect Equity Data. They are only for the indices data that is downloaded separately. Also many of them do not work. I've ported them as-is from the old software, however, it doesn't seem to be working. If someone can help figure this out, it'll be great.
 - Options and Currency Futures does not work. I was not able to understand the data fully and was short on time, so they are just there and do not work at the moment.
