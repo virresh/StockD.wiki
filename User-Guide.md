@@ -5,6 +5,15 @@ Download the .zip file corresponding to your operating system. For example, if y
 Note that links to zip files on this page can be outdated, hence it's recommended to download from the above link to always get the latest release.
 
 # How to use StockD?  
+
+## For v4.1 and newer
+- Install Microsoft dot net (latest version. >= version 4.8 is recommended) from https://dotnet.microsoft.com/download/dotnet-framework
+- Download the latest release from https://github.com/virresh/StockD/releases/latest.
+- Run the .exe on Windows
+
+*Note* - You do not need to install anything for the 64-bit Linux version
+
+## For v4.0
 - Unzip the downloaded file (You may need an application like 7-zip if your platform doesn't have native .zip support)
 - Please extract the files into a new directory. Do not just double click. Use right-click, and then select Extract To / Extract Here, or whatever similar option you have.
 - On Windows:  
@@ -27,7 +36,13 @@ Note: These profiles are hosted online using Github-Pages. You can see the exact
 You can create your own profiles and load them locally as well using file://\<path to your json\>. However, be wary that these strings are processed by Java 11's String.format function, so you might need some programming knowledge to create the correct string. 
 Also, only "HTTP get" servers will work.
 
-# Do I need Java?
+# Do I need Java/Python?
+### For v4.1 and newer
+You need to have Microsoft Dot Net framework >= 4.8 installed (https://dotnet.microsoft.com/download/dotnet-framework).
+Nothing is required for Linux version.
+Also no need to install Java / Python. These are shipped with the software itself.
+
+### For v4.0
 No, you don't to download anything other than the zip files from the download page. Starting from Java 9, Oracle will not provide any more JRE binaries. Hence you cannot get "java" even if you wanted to. You will need to install the developer version (JDK), and then you can use the cross-platform "StockD.jar" from the releases.
 
 However, I have already provided platform-specific JREs necessary for running the application in the platform-specific corresponding zip files. I advise you to make use of them.
