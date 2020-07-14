@@ -1,4 +1,4 @@
-Starting from StockD v4.3, support for renaming indices has been added. Following things are supported:  
+Starting from StockD v4.2, support for renaming indices has been added. Following things are supported:  
 - Automatically rename indices
 - Keep only those indices present inside index map (Optional)
 - Select indices from those present inside index map (Optional)
