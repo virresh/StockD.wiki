@@ -1,8 +1,8 @@
 # How to download StockD?  
 You will get the downloadable files at https://github.com/virresh/StockD/releases/latest .
 #### How to know which files to download?
-Download the .zip file corresponding to your operating system. For example, if you are using Windows, download [StockD_Windows.exe](https://github.com/virresh/StockD/releases/download/4.2/StockD_Windows.exe), If you're using Linux, download [StockD_x64_Linux](https://github.com/virresh/StockD/releases/download/4.2/StockD_x64_Linux) etc. 
-Note that links to zip files on this page can be outdated, hence it's recommended to download from the above link to always get the latest release.
+Download the file corresponding to your operating system. For example, if you are using Windows, download [StockD_Windows.exe](https://github.com/virresh/StockD/releases/download/4.2/StockD_Windows.exe), If you're using Linux, download [StockD_x64_Linux](https://github.com/virresh/StockD/releases/download/4.2/StockD_x64_Linux) etc. 
+Note that links to files on this page can be outdated, hence it's recommended to download from the above link to always get the latest release.
 
 # How to update StockD?  
 Just download the new exe and replace the old one with it.
