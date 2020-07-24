@@ -65,6 +65,7 @@ You can find information on contributing at https://github.com/virresh/StockD/wi
 - Adjustments for Bonus and Split are not done in this data. User needs to take care of these independently.
 
 # Tips  
+- If your antivirus is flagging StockD exe, (1) Ensure you've downloaded the exe from Github releases only and (2) Add an exception in your antivirus. If for some reason you don't feel comfortable in adding the exception, the source code is open and you can compile the software yourself and get the source code audited for malicious codes by hiring someone who you trust.
 - Uncheck indices download if you only need data of scrips. This will improve the speed
 - Selecting a subset of indices does not affect download speed
 - If downloading large historical data, download in off-market hours, especially night time. 
