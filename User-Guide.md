@@ -35,9 +35,11 @@ The three available profiles are:
 - NSE Daily: This is NSE's "daily" server. The one that you will see on the new official website under "daily" section  
 - NSE Archives: This is NSE's "Archives" server. The one that you will see on the new official website under "archives" section  
 
-Note: These profiles are hosted online using Github-Pages. You can see the exact files at: https://github.com/virresh/StockD/tree/gh-pages
-You can create your own profiles and load them locally as well using file://\<path to your json\>. However, be wary that these strings are processed by Java 11's String.format function, so you might need some programming knowledge to create the correct string. 
+Note: These profiles are hosted online using Github-Pages. You can see the exact files at https://github.com/virresh/StockD/tree/gh-pages
+You can create your own profiles and load them locally as well using file://\<path to your json\>. However, be wary that these strings are processed by ~~Java 11's String.format function~~ python's strftime with additional support for the `^` Glibc extension, so you might need some programming knowledge to create the correct string. 
 Also, only "HTTP get" servers will work.
+
+Note2: You can also edit the `generate_config.json` directly. If this file is not generated yet, just click on update preferences and it'll generate this file for you with your selected configuration inside this file.
 
 # Do I need Java/Python?
 ### For v4.1 and newer
