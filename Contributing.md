@@ -4,8 +4,5 @@ Contributing to the project is possible in the following ways:
 - Create a pull request for solving bugs / adding features if you are a developer
 - Monetary contribution (completely optional. The software is free for everyone to use forever)  
 
-For monetary contributions, you can UPI the contribution amount to (works with PayTM / any e-wallet):  
-```
-vstockd@apl  
-```
-(A/C holder name: Jigyasa Gupta)
+For monetary contributions, you can donate via Buy Me a Coffee:
+https://www.buymeacoffee.com/support4all
