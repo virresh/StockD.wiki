@@ -36,9 +36,9 @@ The available profiles are:
 
 | Profile Name | Profile URL | Description | Minimum StockD version |
 | ------------ | ----------- | ----------- | ----------- |
-| NSE (with delivery data) | https://virresh.github.io/StockD/py/nse_with_delivery_8july2024.json | This is the default. Use this for delivery data. Do not use this for historic data pre 2020 | v4.9 |
-| NSE Daily | https://virresh.github.io/StockD/py/nse_live_8july2024.json | This is the one that you will see on the new official website under "daily" section. Use this for EOD without delivery data | v4.9 |
-| NSE Archives | https://virresh.github.io/StockD/py/nse_archives_8july2024.json | This is the one that you will see on the new official website under "archives" section. Use this for EOD without delivery data for backup | v4.9 |
+| NSE (with delivery data) | https://virresh.github.io/StockD/py/nse_with_delivery_8july2024.json | This is the default. Use this for delivery data. *Do not use this for historic data pre 2024* | v4.9 |
+| NSE Daily | https://virresh.github.io/StockD/py/nse_live_8july2024.json | This is the one that you will see on the new official website under "daily" section. Use this for EOD without delivery data. *Do not use this for historic data pre 2024* | v4.9 |
+| NSE Archives | https://virresh.github.io/StockD/py/nse_archives_8july2024.json | This is the one that you will see on the new official website under "archives" section. Use this for EOD without delivery data for backup. *Do not use this for historic data pre 2024* | v4.9 |
 | NSE (with delivery data) Legacy | https://virresh.github.io/StockD/py/nse_with_delivery.json | This is the default. Use this for delivery data. *Do not use this for historic data pre 2020 or after 8th July 2024* | v4.4 |
 | NSE Daily Legacy | https://virresh.github.io/StockD/py/nse_live.json | This is the one that you will see on the new official website under "daily" section. Use this for EOD without delivery data. *Do not use this for data after 8th July 2024* | v4.0 |
 | NSE Archives Legacy | https://virresh.github.io/StockD/py/nse_archives.json | This is the one that you will see on the new official website under "archives" section. Use this for EOD without delivery data for backup. *Do not use this for data after 8th July 2024* | v4.0 |
